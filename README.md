@@ -143,10 +143,43 @@ No account, no API key, no config file:
 honest-signals check AAPL MSFT NVDA SPY BTCUSDT
 ```
 
-## When the API has no baseline yet
+## A real run
 
-The deployed patternfetch API may not ship `evidence.lift` yet even though the code that
-computes it exists. In that case a real run today looks like this:
+`honest-signals check MSFT SPY NVDA`, against the keyless endpoint with no key and no
+signup, on 2026-07-18:
+
+```
+Watchlist signals - timeframe 1d, completed within 5 bars
+
+Ticker  Pattern             Dir   Bars  Hit rate  Baseline  Lift    Lift 95% CI       n  Verdict
+------  ------------------  ----  ----  --------  --------  ------  -----------  ------  -------
+SPY     head_and_shoulders  bear     2  44.0%     42.0%     +2.0pp  +/-3.4pp      2,152  NO EDGE
+SPY     double_top          bear     0  43.1%     42.0%     +1.1pp  +/-2.7pp      7,508  NO EDGE
+SPY     double_top          bear     2  43.1%     42.0%     +1.1pp  +/-2.7pp      7,508  NO EDGE
+SPY     double_bottom       bull     5  56.9%     57.8%     -0.9pp  +/-2.8pp      6,692  NO EDGE
+MSFT    double_top          bear     0  42.5%     42.0%     +0.5pp  +/-2.6pp      9,032  NO EDGE
+NVDA    bullish_engulfing   bull     4  58.2%     57.8%     +0.4pp  +/-2.6pp     11,535  NO EDGE
+MSFT    bullish_engulfing   bull     5  58.2%     57.8%     +0.4pp  +/-2.6pp     11,535  NO EDGE
+NVDA    double_bottom       bull     4  57.3%     57.8%     -0.5pp  +/-2.8pp      5,818  NO EDGE
+NVDA    doji                neut     0  -         -         -       -                 -  NO DATA
+NVDA    doji                neut     2  -         -         -       -                 -  NO DATA
+
+10 signals firing: 0 beat their baseline, 0 trail it, 8 show no edge over it, 2 could not be measured.
+```
+
+Read the `Hit rate` column against 50% and four of these look like tradeable inverse
+signals. Read it against the `Baseline` column beside it and every one of them is the
+market's own drift. That gap is the entire point of the tool.
+
+Ten signals, nothing that separates from its baseline. That is the ordinary outcome, not
+a failure — see [what the measurement actually found](#what-the-measurement-actually-found).
+
+## When a response carries no baseline
+
+Not every cell can be judged. A response may carry a backtested hit rate but no
+pattern-free baseline for it: an older deployment, a self-hosted or proxied endpoint, or
+a (pattern, timeframe, confidence-band) combination the baseline sweep has not covered.
+Those rows read `NO BASELINE`:
 
 ```
 Ticker   Pattern             Dir   Bars  Hit rate  Baseline  Lift  Lift 95% CI       n  Verdict
@@ -290,8 +323,9 @@ This package does four things on top of that:
    summaries, and a rank that puts the largest separation from baseline first.
 
 Requests go to patternfetch's keyless `/v1/demo` endpoint, which is rate-limited but
-returns the full brief including the backtested evidence — that is why this works with
-no signup. If `PATTERNFETCH_API_KEY` is set, the client uses the keyed endpoints
+returns the full brief — the backtested evidence, the direction-matched baseline, the
+cluster-robust interval and `n` — that is why this works with no signup, and why the
+verdicts above are the same ones a keyed request would produce. If `PATTERNFETCH_API_KEY` is set, the client uses the keyed endpoints
 instead, which raise the rate limit. A free key is available from their API
 (`POST /v1/keys` with an email). Nothing in this package requires one.
 
