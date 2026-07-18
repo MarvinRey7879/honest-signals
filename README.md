@@ -128,12 +128,26 @@ nothing survives correction for how many cells were looked at.**
 
 ## Install
 
+Install straight from the repository:
+
 ```bash
-pip install "honest-signals[cli]"
+pip install "honest-signals[cli] @ git+https://github.com/MarvinRey7879/honest-signals"
+```
+
+Or clone it first, which is what you want if you intend to read or change the code:
+
+```bash
+git clone https://github.com/MarvinRey7879/honest-signals
+cd honest-signals
+pip install -e ".[cli]"
 ```
 
 Python 3.10+. The only hard dependency is `httpx`; the `cli` extra adds `rich` for
-coloured tables.
+coloured tables. Drop `[cli]` if you only want the library — the `honest-signals`
+command needs it.
+
+> Not on PyPI yet. Once it is published, `pip install "honest-signals[cli]"` will be the
+> shorter route; until then the two commands above are the ones that work.
 
 ## 30 seconds
 
@@ -411,6 +425,8 @@ pytest
 The test suite mocks all HTTP through `httpx.MockTransport` and runs against recorded
 API responses in `tests/fixtures/`, including one recorded *before* baselines shipped so
 the missing-baseline path stays covered. It needs no network and no credentials.
+
+Releasing to PyPI is documented in [docs/PUBLISHING.md](docs/PUBLISHING.md).
 
 ## License
 

@@ -1,5 +1,6 @@
 [build-system]
-requires = ["hatchling"]
+# >=1.27 is what understands PEP 639 (`license` as an SPDX expression + `license-files`).
+requires = ["hatchling>=1.27"]
 build-backend = "hatchling.build"
 
 [project]
@@ -8,19 +9,29 @@ version = "0.2.0"
 description = "Check chart patterns against the pattern-free baseline for the same market, so you can see which signals carry any information at all."
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT" }
+# PEP 639: SPDX expression + the file itself, so the licence ships inside the wheel.
+# Note that this replaces the old "License :: OSI Approved :: MIT License" classifier —
+# PyPI rejects a distribution that declares both.
+license = "MIT"
+license-files = ["LICENSE"]
 authors = [{ name = "Marvin Mez" }]
+maintainers = [{ name = "Marvin Mez" }]
 keywords = ["trading", "technical-analysis", "chart-patterns", "backtesting", "statistics", "quant", "base-rate", "lift"]
 classifiers = [
   "Development Status :: 4 - Beta",
+  "Environment :: Console",
   "Intended Audience :: Financial and Insurance Industry",
-  "License :: OSI Approved :: MIT License",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "Operating System :: OS Independent",
   "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
   "Programming Language :: Python :: 3.10",
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
   "Programming Language :: Python :: 3.13",
   "Topic :: Office/Business :: Financial :: Investment",
+  "Topic :: Scientific/Engineering :: Information Analysis",
   "Typing :: Typed",
 ]
 dependencies = [
@@ -42,7 +53,14 @@ honest-signals = "honest_signals.cli:main"
 
 [project.urls]
 Homepage = "https://github.com/MarvinRey7879/honest-signals"
+Repository = "https://github.com/MarvinRey7879/honest-signals"
+Documentation = "https://github.com/MarvinRey7879/honest-signals#readme"
 Issues = "https://github.com/MarvinRey7879/honest-signals/issues"
+Changelog = "https://github.com/MarvinRey7879/honest-signals/releases"
+
+[tool.hatch.build.targets.sdist]
+# Keep the sdist to the package plus what makes it reproducible and reviewable.
+include = ["src/honest_signals", "tests", "README.md", "LICENSE", "pyproject.toml"]
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/honest_signals"]
