@@ -1,0 +1,666 @@
+{
+ "header": {
+  "sym": "MSFT",
+  "tf": "1d",
+  "src": "yahoo",
+  "n": 120,
+  "t0": 1769437800000,
+  "t1": 1784295000000,
+  "asOf": 1784295000000,
+  "delay": "delayed/EOD",
+  "adjusted": true
+ },
+ "codec": {
+  "rows": "387.75,393.65,384.15,390.99,28914900;382.82,388.19,378.65,384.93,27863900;387.8,398.96,386.4,395.63,36253700;398.31,405.99,392.05,401.1,37047400;394.86,398.39,389.39,393.82,33010300",
+  "sax": "cdcfdebe",
+  "precision": 2,
+  "_truncated_for_fixture": true
+ },
+ "analysis": {
+  "patterns": [
+   {
+    "name": "hammer",
+    "confidence": 0.63,
+    "at": 2,
+    "span": 1,
+    "evidence": {
+     "scope": "US stocks & ETFs",
+     "tf": "1d",
+     "band": "0.50-0.75",
+     "horizon": 10,
+     "n": 12605,
+     "hitRate": 0.562,
+     "ci95": 0.009,
+     "dist": {
+      "n": 12605,
+      "horizon": 10,
+      "winRate": 0.562,
+      "median": 0.006,
+      "mean": 0.006,
+      "min": -0.64,
+      "max": 0.695
+     },
+     "definition": "realizable gross directional base rate: fraction of non-overlapping historical hammer occurrences (>=10 bars apart) whose close-to-close return over the 10 bars AFTER the pattern becomes knowable went its expected direction. The forward window starts at detection (no lookahead). No stop, fees or slippage. Not a prediction."
+    }
+   },
+   {
+    "name": "hammer",
+    "confidence": 0.7,
+    "at": 9,
+    "span": 1,
+    "evidence": {
+     "scope": "US stocks & ETFs",
+     "tf": "1d",
+     "band": "0.50-0.75",
+     "horizon": 10,
+     "n": 12605,
+     "hitRate": 0.562,
+     "ci95": 0.009,
+     "dist": {
+      "n": 12605,
+      "horizon": 10,
+      "winRate": 0.562,
+      "median": 0.006,
+      "mean": 0.006,
+      "min": -0.64,
+      "max": 0.695
+     },
+     "definition": "realizable gross directional base rate: fraction of non-overlapping historical hammer occurrences (>=10 bars apart) whose close-to-close return over the 10 bars AFTER the pattern becomes knowable went its expected direction. The forward window starts at detection (no lookahead). No stop, fees or slippage. Not a prediction."
+    }
+   },
+   {
+    "name": "double_bottom",
+    "confidence": 0.72,
+    "at": 15,
+    "span": 7,
+    "evidence": {
+     "scope": "US stocks & ETFs",
+     "tf": "1d",
+     "band": "0.50-0.75",
+     "horizon": 10,
+     "n": 5829,
+     "hitRate": 0.574,
+     "ci95": 0.013,
+     "dist": {
+      "n": 5829,
+      "horizon": 10,
+      "winRate": 0.574,
+      "median": 0.007,
+      "mean": 0.006,
+      "min": -0.405,
+      "max": 0.658
+     },
+     "definition": "realizable gross directional base rate: fraction of non-overlapping historical double_bottom occurrences (>=10 bars apart) whose close-to-close return over the 10 bars AFTER the pattern becomes knowable went its expected direction. The forward window starts at detection +2 pivot-confirming bars (no lookahead). No stop, fees or slippage. Not a prediction."
+    }
+   },
+   {
+    "name": "double_top",
+    "confidence": 0.62,
+    "at": 22,
+    "span": 5,
+    "evidence": {
+     "scope": "US stocks & ETFs",
+     "tf": "1d",
+     "band": "0.50-0.75",
+     "horizon": 10,
+     "n": 6327,
+     "hitRate": 0.412,
+     "ci95": 0.012,
+     "dist": {
+      "n": 6327,
+      "horizon": 10,
+      "winRate": 0.587,
+      "median": 0.008,
+      "mean": 0.007,
+      "min": -0.273,
+      "max": 0.672
+     },
+     "definition": "realizable gross directional base rate: fraction of non-overlapping historical double_top occurrences (>=10 bars apart) whose close-to-close return over the 10 bars AFTER the pattern becomes knowable went its expected direction. The forward window starts at detection +2 pivot-confirming bars (no lookahead). No stop, fees or slippage. Not a prediction."
+    }
+   },
+   {
+    "name": "doji",
+    "confidence": 0.47,
+    "at": 28,
+    "span": 1
+   },
+   {
+    "name": "double_top",
+    "confidence": 0.32,
+    "at": 28,
+    "span": 6,
+    "evidence": {
+     "scope": "US stocks & ETFs",
+     "tf": "1d",
+     "band": "0.00-0.50",
+     "horizon": 10,
+     "n": 9046,
+     "hitRate": 0.424,
+     "ci95": 0.01,
+     "dist": {
+      "n": 9046,
+      "horizon": 10,
+      "winRate": 0.575,
+      "median": 0.007,
+      "mean": 0.006,
+      "min": -0.44,
+      "max": 0.443
+     },
+     "definition": "realizable gross directional base rate: fraction of non-overlapping historical double_top occurrences (>=10 bars apart) whose close-to-close return over the 10 bars AFTER the pattern becomes knowable went its expected direction. The forward window starts at detection +2 pivot-confirming bars (no lookahead). No stop, fees or slippage. Not a prediction."
+    }
+   },
+   {
+    "name": "bullish_engulfing",
+    "confidence": 1,
+    "at": 29,
+    "span": 2,
+    "evidence": {
+     "scope": "US stocks & ETFs",
+     "tf": "1d",
+     "band": "0.75-1.00",
+     "horizon": 10,
+     "n": 11539,
+     "hitRate": 0.579,
+     "ci95": 0.009,
+     "dist": {
+      "n": 11539,
+      "horizon": 10,
+      "winRate": 0.579,
+      "median": 0.008,
+      "mean": 0.008,
+      "min": -0.45,
+      "max": 0.786
+     },
+     "definition": "realizable gross directional base rate: fraction of non-overlapping historical bullish_engulfing occurrences (>=10 bars apart) whose close-to-close return over the 10 bars AFTER the pattern becomes knowable went its expected direction. The forward window starts at detection (no lookahead). No stop, fees or slippage. Not a prediction."
+    }
+   },
+   {
+    "name": "doji",
+    "confidence": 0.07,
+    "at": 31,
+    "span": 1
+   },
+   {
+    "name": "double_bottom",
+    "confidence": 0.44,
+    "at": 33,
+    "span": 10,
+    "evidence": {
+     "scope": "US stocks & ETFs",
+     "tf": "1d",
+     "band": "0.00-0.50",
+     "horizon": 10,
+     "n": 8584,
+     "hitRate": 0.574,
+     "ci95": 0.01,
+     "dist": {
+      "n": 8584,
+      "horizon": 10,
+      "winRate": 0.574,
+      "median": 0.007,
+      "mean": 0.007,
+      "min": -0.352,
+      "max": 0.783
+     },
+     "definition": "realizable gross directional base rate: fraction of non-overlapping historical double_bottom occurrences (>=10 bars apart) whose close-to-close return over the 10 bars AFTER the pattern becomes knowable went its expected direction. The forward window starts at detection +2 pivot-confirming bars (no lookahead). No stop, fees or slippage. Not a prediction."
+    }
+   },
+   {
+    "name": "hammer",
+    "confidence": 0.8,
+    "at": 48,
+    "span": 1,
+    "evidence": {
+     "scope": "US stocks & ETFs",
+     "tf": "1d",
+     "band": "0.75-1.00",
+     "horizon": 10,
+     "n": 5597,
+     "hitRate": 0.577,
+     "ci95": 0.013,
+     "dist": {
+      "n": 5597,
+      "horizon": 10,
+      "winRate": 0.577,
+      "median": 0.007,
+      "mean": 0.005,
+      "min": -0.487,
+      "max": 0.44
+     },
+     "definition": "realizable gross directional base rate: fraction of non-overlapping historical hammer occurrences (>=10 bars apart) whose close-to-close return over the 10 bars AFTER the pattern becomes knowable went its expected direction. The forward window starts at detection (no lookahead). No stop, fees or slippage. Not a prediction."
+    }
+   },
+   {
+    "name": "hammer",
+    "confidence": 0.84,
+    "at": 51,
+    "span": 1,
+    "evidence": {
+     "scope": "US stocks & ETFs",
+     "tf": "1d",
+     "band": "0.75-1.00",
+     "horizon": 10,
+     "n": 5597,
+     "hitRate": 0.577,
+     "ci95": 0.013,
+     "dist": {
+      "n": 5597,
+      "horizon": 10,
+      "winRate": 0.577,
+      "median": 0.007,
+      "mean": 0.005,
+      "min": -0.487,
+      "max": 0.44
+     },
+     "definition": "realizable gross directional base rate: fraction of non-overlapping historical hammer occurrences (>=10 bars apart) whose close-to-close return over the 10 bars AFTER the pattern becomes knowable went its expected direction. The forward window starts at detection (no lookahead). No stop, fees or slippage. Not a prediction."
+    }
+   },
+   {
+    "name": "doji",
+    "confidence": 0.12,
+    "at": 51,
+    "span": 1
+   },
+   {
+    "name": "doji",
+    "confidence": 0.54,
+    "at": 56,
+    "span": 1
+   },
+   {
+    "name": "hammer",
+    "confidence": 0.53,
+    "at": 63,
+    "span": 1,
+    "evidence": {
+     "scope": "US stocks & ETFs",
+     "tf": "1d",
+     "band": "0.50-0.75",
+     "horizon": 10,
+     "n": 12605,
+     "hitRate": 0.562,
+     "ci95": 0.009,
+     "dist": {
+      "n": 12605,
+      "horizon": 10,
+      "winRate": 0.562,
+      "median": 0.006,
+      "mean": 0.006,
+      "min": -0.64,
+      "max": 0.695
+     },
+     "definition": "realizable gross directional base rate: fraction of non-overlapping historical hammer occurrences (>=10 bars apart) whose close-to-close return over the 10 bars AFTER the pattern becomes knowable went its expected direction. The forward window starts at detection (no lookahead). No stop, fees or slippage. Not a prediction."
+    }
+   },
+   {
+    "name": "double_top",
+    "confidence": 0.56,
+    "at": 64,
+    "span": 4,
+    "evidence": {
+     "scope": "US stocks & ETFs",
+     "tf": "1d",
+     "band": "0.50-0.75",
+     "horizon": 10,
+     "n": 6327,
+     "hitRate": 0.412,
+     "ci95": 0.012,
+     "dist": {
+      "n": 6327,
+      "horizon": 10,
+      "winRate": 0.587,
+      "median": 0.008,
+      "mean": 0.007,
+      "min": -0.273,
+      "max": 0.672
+     },
+     "definition": "realizable gross directional base rate: fraction of non-overlapping historical double_top occurrences (>=10 bars apart) whose close-to-close return over the 10 bars AFTER the pattern becomes knowable went its expected direction. The forward window starts at detection +2 pivot-confirming bars (no lookahead). No stop, fees or slippage. Not a prediction."
+    }
+   },
+   {
+    "name": "head_and_shoulders",
+    "confidence": 0.81,
+    "at": 64,
+    "span": 7,
+    "evidence": {
+     "scope": "US stocks & ETFs",
+     "tf": "1d",
+     "band": "0.75-1.00",
+     "horizon": 10,
+     "n": 2802,
+     "hitRate": 0.417,
+     "ci95": 0.018,
+     "dist": {
+      "n": 2802,
+      "horizon": 10,
+      "winRate": 0.582,
+      "median": 0.008,
+      "mean": 0.006,
+      "min": -0.326,
+      "max": 0.354
+     },
+     "definition": "realizable gross directional base rate: fraction of non-overlapping historical head_and_shoulders occurrences (>=10 bars apart) whose close-to-close return over the 10 bars AFTER the pattern becomes knowable went its expected direction. The forward window starts at detection +2 pivot-confirming bars (no lookahead). No stop, fees or slippage. Not a prediction."
+    }
+   },
+   {
+    "name": "doji",
+    "confidence": 0.82,
+    "at": 65,
+    "span": 1
+   },
+   {
+    "name": "bearish_engulfing",
+    "confidence": 0.95,
+    "at": 69,
+    "span": 2,
+    "evidence": {
+     "scope": "US stocks & ETFs",
+     "tf": "1d",
+     "band": "0.75-1.00",
+     "horizon": 10,
+     "n": 12799,
+     "hitRate": 0.413,
+     "ci95": 0.009,
+     "dist": {
+      "n": 12799,
+      "horizon": 10,
+      "winRate": 0.586,
+      "median": 0.008,
+      "mean": 0.009,
+      "min": -0.442,
+      "max": 0.578
+     },
+     "definition": "realizable gross directional base rate: fraction of non-overlapping historical bearish_engulfing occurrences (>=10 bars apart) whose close-to-close return over the 10 bars AFTER the pattern becomes knowable went its expected direction. The forward window starts at detection (no lookahead). No stop, fees or slippage. Not a prediction."
+    }
+   },
+   {
+    "name": "double_bottom",
+    "confidence": 0.12,
+    "at": 70,
+    "span": 4,
+    "evidence": {
+     "scope": "US stocks & ETFs",
+     "tf": "1d",
+     "band": "0.00-0.50",
+     "horizon": 10,
+     "n": 8584,
+     "hitRate": 0.574,
+     "ci95": 0.01,
+     "dist": {
+      "n": 8584,
+      "horizon": 10,
+      "winRate": 0.574,
+      "median": 0.007,
+      "mean": 0.007,
+      "min": -0.352,
+      "max": 0.783
+     },
+     "definition": "realizable gross directional base rate: fraction of non-overlapping historical double_bottom occurrences (>=10 bars apart) whose close-to-close return over the 10 bars AFTER the pattern becomes knowable went its expected direction. The forward window starts at detection +2 pivot-confirming bars (no lookahead). No stop, fees or slippage. Not a prediction."
+    }
+   },
+   {
+    "name": "doji",
+    "confidence": 0.28,
+    "at": 71,
+    "span": 1
+   },
+   {
+    "name": "double_top",
+    "confidence": 0.15,
+    "at": 71,
+    "span": 3,
+    "evidence": {
+     "scope": "US stocks & ETFs",
+     "tf": "1d",
+     "band": "0.00-0.50",
+     "horizon": 10,
+     "n": 9046,
+     "hitRate": 0.424,
+     "ci95": 0.01,
+     "dist": {
+      "n": 9046,
+      "horizon": 10,
+      "winRate": 0.575,
+      "median": 0.007,
+      "mean": 0.006,
+      "min": -0.44,
+      "max": 0.443
+     },
+     "definition": "realizable gross directional base rate: fraction of non-overlapping historical double_top occurrences (>=10 bars apart) whose close-to-close return over the 10 bars AFTER the pattern becomes knowable went its expected direction. The forward window starts at detection +2 pivot-confirming bars (no lookahead). No stop, fees or slippage. Not a prediction."
+    }
+   },
+   {
+    "name": "bearish_engulfing",
+    "confidence": 0.7,
+    "at": 74,
+    "span": 2,
+    "evidence": {
+     "scope": "US stocks & ETFs",
+     "tf": "1d",
+     "band": "0.50-0.75",
+     "horizon": 10,
+     "n": 1721,
+     "hitRate": 0.411,
+     "ci95": 0.023,
+     "dist": {
+      "n": 1721,
+      "horizon": 10,
+      "winRate": 0.587,
+      "median": 0.009,
+      "mean": 0.008,
+      "min": -0.268,
+      "max": 0.32
+     },
+     "definition": "realizable gross directional base rate: fraction of non-overlapping historical bearish_engulfing occurrences (>=10 bars apart) whose close-to-close return over the 10 bars AFTER the pattern becomes knowable went its expected direction. The forward window starts at detection (no lookahead). No stop, fees or slippage. Not a prediction."
+    }
+   },
+   {
+    "name": "double_bottom",
+    "confidence": 0.48,
+    "at": 76,
+    "span": 6,
+    "evidence": {
+     "scope": "US stocks & ETFs",
+     "tf": "1d",
+     "band": "0.00-0.50",
+     "horizon": 10,
+     "n": 8584,
+     "hitRate": 0.574,
+     "ci95": 0.01,
+     "dist": {
+      "n": 8584,
+      "horizon": 10,
+      "winRate": 0.574,
+      "median": 0.007,
+      "mean": 0.007,
+      "min": -0.352,
+      "max": 0.783
+     },
+     "definition": "realizable gross directional base rate: fraction of non-overlapping historical double_bottom occurrences (>=10 bars apart) whose close-to-close return over the 10 bars AFTER the pattern becomes knowable went its expected direction. The forward window starts at detection +2 pivot-confirming bars (no lookahead). No stop, fees or slippage. Not a prediction."
+    }
+   },
+   {
+    "name": "double_top",
+    "confidence": 0.45,
+    "at": 79,
+    "span": 8,
+    "evidence": {
+     "scope": "US stocks & ETFs",
+     "tf": "1d",
+     "band": "0.00-0.50",
+     "horizon": 10,
+     "n": 9046,
+     "hitRate": 0.424,
+     "ci95": 0.01,
+     "dist": {
+      "n": 9046,
+      "horizon": 10,
+      "winRate": 0.575,
+      "median": 0.007,
+      "mean": 0.006,
+      "min": -0.44,
+      "max": 0.443
+     },
+     "definition": "realizable gross directional base rate: fraction of non-overlapping historical double_top occurrences (>=10 bars apart) whose close-to-close return over the 10 bars AFTER the pattern becomes knowable went its expected direction. The forward window starts at detection +2 pivot-confirming bars (no lookahead). No stop, fees or slippage. Not a prediction."
+    }
+   },
+   {
+    "name": "doji",
+    "confidence": 0.41,
+    "at": 83,
+    "span": 1
+   },
+   {
+    "name": "hammer",
+    "confidence": 0.89,
+    "at": 96,
+    "span": 1,
+    "evidence": {
+     "scope": "US stocks & ETFs",
+     "tf": "1d",
+     "band": "0.75-1.00",
+     "horizon": 10,
+     "n": 5597,
+     "hitRate": 0.577,
+     "ci95": 0.013,
+     "dist": {
+      "n": 5597,
+      "horizon": 10,
+      "winRate": 0.577,
+      "median": 0.007,
+      "mean": 0.005,
+      "min": -0.487,
+      "max": 0.44
+     },
+     "definition": "realizable gross directional base rate: fraction of non-overlapping historical hammer occurrences (>=10 bars apart) whose close-to-close return over the 10 bars AFTER the pattern becomes knowable went its expected direction. The forward window starts at detection (no lookahead). No stop, fees or slippage. Not a prediction."
+    }
+   },
+   {
+    "name": "doji",
+    "confidence": 0.27,
+    "at": 96,
+    "span": 1
+   },
+   {
+    "name": "doji",
+    "confidence": 0.62,
+    "at": 110,
+    "span": 1
+   },
+   {
+    "name": "double_top",
+    "confidence": 0.22,
+    "at": 111,
+    "span": 14,
+    "evidence": {
+     "scope": "US stocks & ETFs",
+     "tf": "1d",
+     "band": "0.00-0.50",
+     "horizon": 10,
+     "n": 9046,
+     "hitRate": 0.424,
+     "ci95": 0.01,
+     "dist": {
+      "n": 9046,
+      "horizon": 10,
+      "winRate": 0.575,
+      "median": 0.007,
+      "mean": 0.006,
+      "min": -0.44,
+      "max": 0.443
+     },
+     "definition": "realizable gross directional base rate: fraction of non-overlapping historical double_top occurrences (>=10 bars apart) whose close-to-close return over the 10 bars AFTER the pattern becomes knowable went its expected direction. The forward window starts at detection +2 pivot-confirming bars (no lookahead). No stop, fees or slippage. Not a prediction."
+    }
+   },
+   {
+    "name": "bullish_engulfing",
+    "confidence": 1,
+    "at": 113,
+    "span": 2,
+    "evidence": {
+     "scope": "US stocks & ETFs",
+     "tf": "1d",
+     "band": "0.75-1.00",
+     "horizon": 10,
+     "n": 11539,
+     "hitRate": 0.579,
+     "ci95": 0.009,
+     "dist": {
+      "n": 11539,
+      "horizon": 10,
+      "winRate": 0.579,
+      "median": 0.008,
+      "mean": 0.008,
+      "min": -0.45,
+      "max": 0.786
+     },
+     "definition": "realizable gross directional base rate: fraction of non-overlapping historical bullish_engulfing occurrences (>=10 bars apart) whose close-to-close return over the 10 bars AFTER the pattern becomes knowable went its expected direction. The forward window starts at detection (no lookahead). No stop, fees or slippage. Not a prediction."
+    }
+   }
+  ],
+  "levels": {
+   "resistance": [
+    {
+     "price": 430.244147,
+     "strength": 1
+    },
+    {
+     "price": 403.971757,
+     "strength": 0.6
+    },
+    {
+     "price": 420.836099,
+     "strength": 0.4
+    },
+    {
+     "price": 373.181727,
+     "strength": 0.2
+    },
+    {
+     "price": 384.16795,
+     "strength": 0.2
+    }
+   ],
+   "support": [
+    {
+     "price": 391.449205,
+     "strength": 1
+    },
+    {
+     "price": 380.601677,
+     "strength": 0.75
+    },
+    {
+     "price": 410.17064,
+     "strength": 0.75
+    },
+    {
+     "price": 398.581732,
+     "strength": 0.5
+    },
+    {
+     "price": 349.200012,
+     "strength": 0.25
+    }
+   ]
+  },
+  "regime": {
+   "trend": "range",
+   "strength": 0.81,
+   "volPct": 3.07
+  },
+  "indicators": {
+   "rsi": {
+    "v": 51.88,
+    "state": "neutral"
+   },
+   "ema": {
+    "v": 389.13,
+    "state": "mixed"
+   }
+  },
+  "nl": "MSFT: ranging (strong), -1.82% last 1d, RSI 51.88 (neutral), bullish_engulfing (conf 1, n=2, hist 58% over 10b)."
+ },
+ "disclaimer": "patternfetch provides impersonal market data and algorithmic signals for informational purposes only. NOT investment, financial, legal or tax advice and not a recommendation to buy, sell or hold any security or crypto-asset. Outputs are not personalized to you. Past performance and historical analogs do not guarantee future results; signals are probabilistic, may be inaccurate, and guarantee no profit. Markets are volatile and you may lose capital. Do your own research. Data provided \"as is\", no warranty. See patternfetch.com/terms.",
+ "methodologyUrl": "https://patternfetch.com/methodology"
+}

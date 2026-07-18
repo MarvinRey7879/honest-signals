@@ -1,0 +1,151 @@
+{
+ "header": {
+  "sym": "BTCUSDT",
+  "tf": "1d",
+  "src": "yahoo",
+  "n": 120,
+  "asOf": 1784295000000,
+  "delay": "delayed/EOD",
+  "adjusted": true
+ },
+ "codec": {
+  "rows": "100,101,99,100.5,1000000",
+  "sax": "abc",
+  "precision": 2
+ },
+ "analysis": {
+  "patterns": [
+   {
+    "name": "doji",
+    "confidence": 0.55,
+    "at": 119,
+    "span": 1
+   },
+   {
+    "name": "double_top",
+    "confidence": 0.6,
+    "at": 116,
+    "span": 3,
+    "evidence": {
+     "scope": "major crypto pairs",
+     "tf": "1d",
+     "band": "0.50-0.75",
+     "horizon": 10,
+     "n": 149,
+     "hitRate": 0.604,
+     "ci95": 0.079,
+     "dist": {
+      "n": 149,
+      "horizon": 10,
+      "winRate": 0.396,
+      "median": -0.021,
+      "mean": -0.008,
+      "min": -0.271,
+      "max": 0.655
+     },
+     "lift": {
+      "baseline": 0.506164,
+      "baselineN": 2839,
+      "lift": 0.097836,
+      "ci95": 0.080654,
+      "ci95Clustered": 0.084223,
+      "informative": true,
+      "reading": "above-baseline"
+     },
+     "definition": "realizable gross directional base rate: fraction of non-overlapping historical double_top occurrences (>=10 bars apart) whose close-to-close return over the 10 bars AFTER the pattern becomes knowable went its expected direction. The forward window starts at detection +2 pivot-confirming bars (no lookahead). No stop, fees or slippage. Not a prediction."
+    }
+   },
+   {
+    "name": "double_bottom",
+    "confidence": 0.65,
+    "at": 115,
+    "span": 4,
+    "evidence": {
+     "scope": "major crypto pairs",
+     "tf": "1d",
+     "band": "0.50-0.75",
+     "horizon": 10,
+     "n": 143,
+     "hitRate": 0.371,
+     "ci95": 0.079,
+     "dist": {
+      "n": 143,
+      "horizon": 10,
+      "winRate": 0.371,
+      "median": -0.019,
+      "mean": -0.013,
+      "min": -0.427,
+      "max": 1.588
+     },
+     "lift": {
+      "baseline": 0.493484,
+      "baselineN": 2839,
+      "lift": -0.122484,
+      "ci95": 0.081285,
+      "ci95Clustered": 0.089128,
+      "informative": true,
+      "reading": "below-baseline"
+     },
+     "definition": "realizable gross directional base rate: fraction of non-overlapping historical double_bottom occurrences (>=10 bars apart) whose close-to-close return over the 10 bars AFTER the pattern becomes knowable went its expected direction. The forward window starts at detection +2 pivot-confirming bars (no lookahead). No stop, fees or slippage. Not a prediction."
+    }
+   },
+   {
+    "name": "bearish_engulfing",
+    "confidence": 1.0,
+    "at": 117,
+    "span": 2,
+    "evidence": {
+     "scope": "major crypto pairs",
+     "tf": "1d",
+     "band": "0.75-1.00",
+     "horizon": 10,
+     "n": 1214,
+     "hitRate": 0.502,
+     "ci95": 0.028,
+     "dist": {
+      "n": 1214,
+      "horizon": 10,
+      "winRate": 0.498,
+      "median": -0.001,
+      "mean": 0.019,
+      "min": -0.493,
+      "max": 4.077
+     },
+     "lift": {
+      "baseline": 0.506164,
+      "baselineN": 2839,
+      "lift": -0.004164,
+      "ci95": 0.033605,
+      "ci95Clustered": 0.03964,
+      "informative": false,
+      "reading": "indistinguishable-from-baseline"
+     },
+     "definition": "realizable gross directional base rate: fraction of non-overlapping historical bearish_engulfing occurrences (>=10 bars apart) whose close-to-close return over the 10 bars AFTER the pattern becomes knowable went its expected direction. The forward window starts at detection (no lookahead). No stop, fees or slippage. Not a prediction."
+    }
+   }
+  ],
+  "levels": {
+   "support": [],
+   "resistance": []
+  },
+  "regime": {
+   "trend": "up",
+   "strength": 0.6,
+   "volPct": 1.2
+  },
+  "indicators": {
+   "rsi": {
+    "v": 55.0,
+    "state": "neutral"
+   },
+   "ema": {
+    "v": 100.0,
+    "state": "above_20_50"
+   }
+  },
+  "nl": "BTCUSDT: uptrend."
+ },
+ "disclaimer": "Informational only. Not investment advice. Base rates are historical frequencies over a fixed corpus, gross of fees, slippage and stops.",
+ "methodologyUrl": "https://patternfetch.com/methodology",
+ "asOf": "2026-07-18"
+}

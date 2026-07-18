@@ -1,0 +1,1956 @@
+{
+ "asOf": "2026-07-18",
+ "horizon": 10,
+ "minN": 30,
+ "baselines": {
+  "US stocks & ETFs|4h": {
+   "tf": "4h",
+   "horizon": 10,
+   "n": 11583,
+   "up": 0.53967,
+   "down": 0.460243,
+   "flat": 8.6e-05
+  },
+  "US stocks & ETFs|1h": {
+   "tf": "1h",
+   "horizon": 10,
+   "n": 40716,
+   "up": 0.526795,
+   "down": 0.47232,
+   "flat": 0.000884
+  },
+  "US stocks & ETFs|1w": {
+   "tf": "1w",
+   "horizon": 10,
+   "n": 16873,
+   "up": 0.611569,
+   "down": 0.387779,
+   "flat": 0.000652
+  },
+  "US stocks & ETFs|1d": {
+   "tf": "1d",
+   "horizon": 10,
+   "n": 46038,
+   "up": 0.578413,
+   "down": 0.419979,
+   "flat": 0.001607
+  },
+  "major crypto pairs|1d": {
+   "tf": "1d",
+   "horizon": 10,
+   "n": 2839,
+   "up": 0.493484,
+   "down": 0.506164,
+   "flat": 0.000352
+  },
+  "major crypto pairs|4h": {
+   "tf": "4h",
+   "horizon": 10,
+   "n": 11990,
+   "up": 0.496997,
+   "down": 0.500667,
+   "flat": 0.002335
+  },
+  "major crypto pairs|1h": {
+   "tf": "1h",
+   "horizon": 10,
+   "n": 19990,
+   "up": 0.504552,
+   "down": 0.491746,
+   "flat": 0.003702
+  }
+ },
+ "cells": [
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "bearish_engulfing",
+   "tf": "1d",
+   "band": "0.50-0.75",
+   "n": 1719,
+   "hitRate": 0.414,
+   "ci95": 0.023,
+   "lift": {
+    "baseline": 0.419979,
+    "baselineN": 46038,
+    "lift": -0.005979,
+    "ci95": 0.023717,
+    "ci95Clustered": 0.03476,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "bearish_engulfing",
+   "tf": "1d",
+   "band": "0.75-1.00",
+   "n": 12842,
+   "hitRate": 0.413,
+   "ci95": 0.009,
+   "lift": {
+    "baseline": 0.419979,
+    "baselineN": 46038,
+    "lift": -0.006979,
+    "ci95": 0.009636,
+    "ci95Clustered": 0.02602,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "bearish_engulfing",
+   "tf": "1h",
+   "band": "0.50-0.75",
+   "n": 4855,
+   "hitRate": 0.465,
+   "ci95": 0.014,
+   "lift": {
+    "baseline": 0.47232,
+    "baselineN": 40716,
+    "lift": -0.00732,
+    "ci95": 0.014845,
+    "ci95Clustered": 0.021395,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "bearish_engulfing",
+   "tf": "1h",
+   "band": "0.75-1.00",
+   "n": 14374,
+   "hitRate": 0.471,
+   "ci95": 0.008,
+   "lift": {
+    "baseline": 0.47232,
+    "baselineN": 40716,
+    "lift": -0.00132,
+    "ci95": 0.009492,
+    "ci95Clustered": 0.01799,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "bearish_engulfing",
+   "tf": "1w",
+   "band": "0.50-0.75",
+   "n": 1180,
+   "hitRate": 0.401,
+   "ci95": 0.028,
+   "lift": {
+    "baseline": 0.387779,
+    "baselineN": 16873,
+    "lift": 0.013221,
+    "ci95": 0.028914,
+    "ci95Clustered": 0.042351,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "bearish_engulfing",
+   "tf": "1w",
+   "band": "0.75-1.00",
+   "n": 5595,
+   "hitRate": 0.379,
+   "ci95": 0.013,
+   "lift": {
+    "baseline": 0.387779,
+    "baselineN": 16873,
+    "lift": -0.008779,
+    "ci95": 0.014685,
+    "ci95Clustered": 0.034058,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "bearish_engulfing",
+   "tf": "4h",
+   "band": "0.50-0.75",
+   "n": 749,
+   "hitRate": 0.429,
+   "ci95": 0.035,
+   "lift": {
+    "baseline": 0.460243,
+    "baselineN": 11583,
+    "lift": -0.031243,
+    "ci95": 0.036589,
+    "ci95Clustered": 0.052922,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "bearish_engulfing",
+   "tf": "4h",
+   "band": "0.75-1.00",
+   "n": 3550,
+   "hitRate": 0.441,
+   "ci95": 0.016,
+   "lift": {
+    "baseline": 0.460243,
+    "baselineN": 11583,
+    "lift": -0.019243,
+    "ci95": 0.018686,
+    "ci95Clustered": 0.038325,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "bullish_engulfing",
+   "tf": "1d",
+   "band": "0.50-0.75",
+   "n": 1541,
+   "hitRate": 0.565,
+   "ci95": 0.025,
+   "lift": {
+    "baseline": 0.578413,
+    "baselineN": 46038,
+    "lift": -0.013413,
+    "ci95": 0.02516,
+    "ci95Clustered": 0.035874,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "bullish_engulfing",
+   "tf": "1d",
+   "band": "0.75-1.00",
+   "n": 11535,
+   "hitRate": 0.582,
+   "ci95": 0.009,
+   "lift": {
+    "baseline": 0.578413,
+    "baselineN": 46038,
+    "lift": 0.003587,
+    "ci95": 0.010068,
+    "ci95Clustered": 0.026119,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "bullish_engulfing",
+   "tf": "1h",
+   "band": "0.50-0.75",
+   "n": 5028,
+   "hitRate": 0.523,
+   "ci95": 0.014,
+   "lift": {
+    "baseline": 0.526795,
+    "baselineN": 40716,
+    "lift": -0.003795,
+    "ci95": 0.014633,
+    "ci95Clustered": 0.020071,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "bullish_engulfing",
+   "tf": "1h",
+   "band": "0.75-1.00",
+   "n": 14204,
+   "hitRate": 0.523,
+   "ci95": 0.008,
+   "lift": {
+    "baseline": 0.526795,
+    "baselineN": 40716,
+    "lift": -0.003795,
+    "ci95": 0.009539,
+    "ci95Clustered": 0.017365,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "bullish_engulfing",
+   "tf": "1w",
+   "band": "0.50-0.75",
+   "n": 1062,
+   "hitRate": 0.59,
+   "ci95": 0.03,
+   "lift": {
+    "baseline": 0.611569,
+    "baselineN": 16873,
+    "lift": -0.021569,
+    "ci95": 0.030481,
+    "ci95Clustered": 0.045137,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "bullish_engulfing",
+   "tf": "1w",
+   "band": "0.75-1.00",
+   "n": 5373,
+   "hitRate": 0.596,
+   "ci95": 0.013,
+   "lift": {
+    "baseline": 0.611569,
+    "baselineN": 16873,
+    "lift": -0.015569,
+    "ci95": 0.015041,
+    "ci95Clustered": 0.036593,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "bullish_engulfing",
+   "tf": "4h",
+   "band": "0.50-0.75",
+   "n": 854,
+   "hitRate": 0.539,
+   "ci95": 0.033,
+   "lift": {
+    "baseline": 0.53967,
+    "baselineN": 11583,
+    "lift": -0.00067,
+    "ci95": 0.034643,
+    "ci95Clustered": 0.048187,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "bullish_engulfing",
+   "tf": "4h",
+   "band": "0.75-1.00",
+   "n": 3393,
+   "hitRate": 0.526,
+   "ci95": 0.017,
+   "lift": {
+    "baseline": 0.53967,
+    "baselineN": 11583,
+    "lift": -0.01367,
+    "ci95": 0.019097,
+    "ci95Clustered": 0.039197,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "double_bottom",
+   "tf": "1d",
+   "band": "0.00-0.50",
+   "n": 8573,
+   "hitRate": 0.572,
+   "ci95": 0.01,
+   "lift": {
+    "baseline": 0.578413,
+    "baselineN": 46038,
+    "lift": -0.006413,
+    "ci95": 0.011404,
+    "ci95Clustered": 0.026563,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "double_bottom",
+   "tf": "1d",
+   "band": "0.50-0.75",
+   "n": 5818,
+   "hitRate": 0.573,
+   "ci95": 0.013,
+   "lift": {
+    "baseline": 0.578413,
+    "baselineN": 46038,
+    "lift": -0.005413,
+    "ci95": 0.013487,
+    "ci95Clustered": 0.028205,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "double_bottom",
+   "tf": "1d",
+   "band": "0.75-1.00",
+   "n": 6692,
+   "hitRate": 0.569,
+   "ci95": 0.012,
+   "lift": {
+    "baseline": 0.578413,
+    "baselineN": 46038,
+    "lift": -0.009413,
+    "ci95": 0.012694,
+    "ci95Clustered": 0.027847,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "double_bottom",
+   "tf": "1h",
+   "band": "0.00-0.50",
+   "n": 8544,
+   "hitRate": 0.538,
+   "ci95": 0.011,
+   "lift": {
+    "baseline": 0.526795,
+    "baselineN": 40716,
+    "lift": 0.011205,
+    "ci95": 0.011631,
+    "ci95Clustered": 0.01842,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "double_bottom",
+   "tf": "1h",
+   "band": "0.50-0.75",
+   "n": 7762,
+   "hitRate": 0.526,
+   "ci95": 0.011,
+   "lift": {
+    "baseline": 0.526795,
+    "baselineN": 40716,
+    "lift": -0.000795,
+    "ci95": 0.012121,
+    "ci95Clustered": 0.020318,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "double_bottom",
+   "tf": "1h",
+   "band": "0.75-1.00",
+   "n": 10075,
+   "hitRate": 0.515,
+   "ci95": 0.01,
+   "lift": {
+    "baseline": 0.526795,
+    "baselineN": 40716,
+    "lift": -0.011795,
+    "ci95": 0.010898,
+    "ci95Clustered": 0.01899,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "double_bottom",
+   "tf": "1w",
+   "band": "0.00-0.50",
+   "n": 1591,
+   "hitRate": 0.617,
+   "ci95": 0.024,
+   "lift": {
+    "baseline": 0.611569,
+    "baselineN": 16873,
+    "lift": 0.005431,
+    "ci95": 0.024994,
+    "ci95Clustered": 0.03974,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "double_bottom",
+   "tf": "1w",
+   "band": "0.50-0.75",
+   "n": 982,
+   "hitRate": 0.634,
+   "ci95": 0.03,
+   "lift": {
+    "baseline": 0.611569,
+    "baselineN": 16873,
+    "lift": 0.022431,
+    "ci95": 0.031014,
+    "ci95Clustered": 0.042152,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "double_bottom",
+   "tf": "1w",
+   "band": "0.75-1.00",
+   "n": 945,
+   "hitRate": 0.612,
+   "ci95": 0.031,
+   "lift": {
+    "baseline": 0.611569,
+    "baselineN": 16873,
+    "lift": 0.000431,
+    "ci95": 0.031928,
+    "ci95Clustered": 0.046017,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "double_bottom",
+   "tf": "4h",
+   "band": "0.00-0.50",
+   "n": 2142,
+   "hitRate": 0.526,
+   "ci95": 0.021,
+   "lift": {
+    "baseline": 0.53967,
+    "baselineN": 11583,
+    "lift": -0.01367,
+    "ci95": 0.023012,
+    "ci95Clustered": 0.044477,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "double_bottom",
+   "tf": "4h",
+   "band": "0.50-0.75",
+   "n": 1575,
+   "hitRate": 0.527,
+   "ci95": 0.025,
+   "lift": {
+    "baseline": 0.53967,
+    "baselineN": 11583,
+    "lift": -0.01267,
+    "ci95": 0.026275,
+    "ci95Clustered": 0.044357,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "double_bottom",
+   "tf": "4h",
+   "band": "0.75-1.00",
+   "n": 1773,
+   "hitRate": 0.541,
+   "ci95": 0.023,
+   "lift": {
+    "baseline": 0.53967,
+    "baselineN": 11583,
+    "lift": 0.00133,
+    "ci95": 0.024908,
+    "ci95Clustered": 0.042917,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "double_top",
+   "tf": "1d",
+   "band": "0.00-0.50",
+   "n": 9032,
+   "hitRate": 0.425,
+   "ci95": 0.01,
+   "lift": {
+    "baseline": 0.419979,
+    "baselineN": 46038,
+    "lift": 0.005021,
+    "ci95": 0.011148,
+    "ci95Clustered": 0.026063,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "double_top",
+   "tf": "1d",
+   "band": "0.50-0.75",
+   "n": 6314,
+   "hitRate": 0.411,
+   "ci95": 0.012,
+   "lift": {
+    "baseline": 0.419979,
+    "baselineN": 46038,
+    "lift": -0.008979,
+    "ci95": 0.012947,
+    "ci95Clustered": 0.027171,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "double_top",
+   "tf": "1d",
+   "band": "0.75-1.00",
+   "n": 7508,
+   "hitRate": 0.431,
+   "ci95": 0.011,
+   "lift": {
+    "baseline": 0.419979,
+    "baselineN": 46038,
+    "lift": 0.011021,
+    "ci95": 0.012075,
+    "ci95Clustered": 0.027093,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "double_top",
+   "tf": "1h",
+   "band": "0.00-0.50",
+   "n": 8388,
+   "hitRate": 0.474,
+   "ci95": 0.011,
+   "lift": {
+    "baseline": 0.47232,
+    "baselineN": 40716,
+    "lift": 0.00168,
+    "ci95": 0.011735,
+    "ci95Clustered": 0.019742,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "double_top",
+   "tf": "1h",
+   "band": "0.50-0.75",
+   "n": 7948,
+   "hitRate": 0.472,
+   "ci95": 0.011,
+   "lift": {
+    "baseline": 0.47232,
+    "baselineN": 40716,
+    "lift": -0.00032,
+    "ci95": 0.011999,
+    "ci95Clustered": 0.019876,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "double_top",
+   "tf": "1h",
+   "band": "0.75-1.00",
+   "n": 10502,
+   "hitRate": 0.472,
+   "ci95": 0.01,
+   "lift": {
+    "baseline": 0.47232,
+    "baselineN": 40716,
+    "lift": -0.00032,
+    "ci95": 0.010709,
+    "ci95Clustered": 0.019965,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "double_top",
+   "tf": "1w",
+   "band": "0.00-0.50",
+   "n": 1846,
+   "hitRate": 0.358,
+   "ci95": 0.022,
+   "lift": {
+    "baseline": 0.387779,
+    "baselineN": 16873,
+    "lift": -0.029779,
+    "ci95": 0.023073,
+    "ci95Clustered": 0.036351,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "double_top",
+   "tf": "1w",
+   "band": "0.50-0.75",
+   "n": 1080,
+   "hitRate": 0.363,
+   "ci95": 0.029,
+   "lift": {
+    "baseline": 0.387779,
+    "baselineN": 16873,
+    "lift": -0.024779,
+    "ci95": 0.029607,
+    "ci95Clustered": 0.045163,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "double_top",
+   "tf": "1w",
+   "band": "0.75-1.00",
+   "n": 1098,
+   "hitRate": 0.361,
+   "ci95": 0.028,
+   "lift": {
+    "baseline": 0.387779,
+    "baselineN": 16873,
+    "lift": -0.026779,
+    "ci95": 0.029345,
+    "ci95Clustered": 0.041779,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "double_top",
+   "tf": "4h",
+   "band": "0.00-0.50",
+   "n": 2265,
+   "hitRate": 0.467,
+   "ci95": 0.021,
+   "lift": {
+    "baseline": 0.460243,
+    "baselineN": 11583,
+    "lift": 0.006757,
+    "ci95": 0.022462,
+    "ci95Clustered": 0.040382,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "double_top",
+   "tf": "4h",
+   "band": "0.50-0.75",
+   "n": 1615,
+   "hitRate": 0.479,
+   "ci95": 0.024,
+   "lift": {
+    "baseline": 0.460243,
+    "baselineN": 11583,
+    "lift": 0.018757,
+    "ci95": 0.026,
+    "ci95Clustered": 0.043193,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "double_top",
+   "tf": "4h",
+   "band": "0.75-1.00",
+   "n": 1966,
+   "hitRate": 0.459,
+   "ci95": 0.022,
+   "lift": {
+    "baseline": 0.460243,
+    "baselineN": 11583,
+    "lift": -0.001243,
+    "ci95": 0.023825,
+    "ci95Clustered": 0.041152,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "hammer",
+   "tf": "1d",
+   "band": "0.50-0.75",
+   "n": 12605,
+   "hitRate": 0.563,
+   "ci95": 0.009,
+   "lift": {
+    "baseline": 0.578413,
+    "baselineN": 46038,
+    "lift": -0.015413,
+    "ci95": 0.009764,
+    "ci95Clustered": 0.023746,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "hammer",
+   "tf": "1d",
+   "band": "0.75-1.00",
+   "n": 5600,
+   "hitRate": 0.577,
+   "ci95": 0.013,
+   "lift": {
+    "baseline": 0.578413,
+    "baselineN": 46038,
+    "lift": -0.001413,
+    "ci95": 0.013703,
+    "ci95Clustered": 0.027451,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "hammer",
+   "tf": "1h",
+   "band": "0.50-0.75",
+   "n": 10601,
+   "hitRate": 0.52,
+   "ci95": 0.01,
+   "lift": {
+    "baseline": 0.526795,
+    "baselineN": 40716,
+    "lift": -0.006795,
+    "ci95": 0.010676,
+    "ci95Clustered": 0.017744,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "hammer",
+   "tf": "1h",
+   "band": "0.75-1.00",
+   "n": 4790,
+   "hitRate": 0.538,
+   "ci95": 0.014,
+   "lift": {
+    "baseline": 0.526795,
+    "baselineN": 40716,
+    "lift": 0.011205,
+    "ci95": 0.014929,
+    "ci95Clustered": 0.022828,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "hammer",
+   "tf": "1w",
+   "band": "0.50-0.75",
+   "n": 4452,
+   "hitRate": 0.627,
+   "ci95": 0.014,
+   "lift": {
+    "baseline": 0.611569,
+    "baselineN": 16873,
+    "lift": 0.015431,
+    "ci95": 0.015997,
+    "ci95Clustered": 0.032692,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "hammer",
+   "tf": "1w",
+   "band": "0.75-1.00",
+   "n": 1993,
+   "hitRate": 0.608,
+   "ci95": 0.021,
+   "lift": {
+    "baseline": 0.611569,
+    "baselineN": 16873,
+    "lift": -0.003569,
+    "ci95": 0.02266,
+    "ci95Clustered": 0.041285,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "hammer",
+   "tf": "4h",
+   "band": "0.50-0.75",
+   "n": 3082,
+   "hitRate": 0.53,
+   "ci95": 0.018,
+   "lift": {
+    "baseline": 0.53967,
+    "baselineN": 11583,
+    "lift": -0.00967,
+    "ci95": 0.019821,
+    "ci95Clustered": 0.036543,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "hammer",
+   "tf": "4h",
+   "band": "0.75-1.00",
+   "n": 1367,
+   "hitRate": 0.516,
+   "ci95": 0.026,
+   "lift": {
+    "baseline": 0.53967,
+    "baselineN": 11583,
+    "lift": -0.02367,
+    "ci95": 0.028004,
+    "ci95Clustered": 0.046186,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "head_and_shoulders",
+   "tf": "1d",
+   "band": "0.00-0.50",
+   "n": 3033,
+   "hitRate": 0.439,
+   "ci95": 0.018,
+   "lift": {
+    "baseline": 0.419979,
+    "baselineN": 46038,
+    "lift": 0.019021,
+    "ci95": 0.018228,
+    "ci95Clustered": 0.030947,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "head_and_shoulders",
+   "tf": "1d",
+   "band": "0.50-0.75",
+   "n": 2152,
+   "hitRate": 0.44,
+   "ci95": 0.021,
+   "lift": {
+    "baseline": 0.419979,
+    "baselineN": 46038,
+    "lift": 0.020021,
+    "ci95": 0.021452,
+    "ci95Clustered": 0.033928,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "head_and_shoulders",
+   "tf": "1d",
+   "band": "0.75-1.00",
+   "n": 2795,
+   "hitRate": 0.42,
+   "ci95": 0.018,
+   "lift": {
+    "baseline": 0.419979,
+    "baselineN": 46038,
+    "lift": 2.1e-05,
+    "ci95": 0.018845,
+    "ci95Clustered": 0.031202,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "head_and_shoulders",
+   "tf": "1h",
+   "band": "0.00-0.50",
+   "n": 2893,
+   "hitRate": 0.478,
+   "ci95": 0.018,
+   "lift": {
+    "baseline": 0.47232,
+    "baselineN": 40716,
+    "lift": 0.00568,
+    "ci95": 0.018837,
+    "ci95Clustered": 0.02599,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "head_and_shoulders",
+   "tf": "1h",
+   "band": "0.50-0.75",
+   "n": 3085,
+   "hitRate": 0.453,
+   "ci95": 0.018,
+   "lift": {
+    "baseline": 0.47232,
+    "baselineN": 40716,
+    "lift": -0.01932,
+    "ci95": 0.018223,
+    "ci95Clustered": 0.024733,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "head_and_shoulders",
+   "tf": "1h",
+   "band": "0.75-1.00",
+   "n": 5189,
+   "hitRate": 0.479,
+   "ci95": 0.014,
+   "lift": {
+    "baseline": 0.47232,
+    "baselineN": 40716,
+    "lift": 0.00668,
+    "ci95": 0.014432,
+    "ci95Clustered": 0.022881,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "head_and_shoulders",
+   "tf": "1w",
+   "band": "0.00-0.50",
+   "n": 643,
+   "hitRate": 0.378,
+   "ci95": 0.037,
+   "lift": {
+    "baseline": 0.387779,
+    "baselineN": 16873,
+    "lift": -0.009779,
+    "ci95": 0.038194,
+    "ci95Clustered": 0.051718,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "head_and_shoulders",
+   "tf": "1w",
+   "band": "0.50-0.75",
+   "n": 366,
+   "hitRate": 0.328,
+   "ci95": 0.048,
+   "lift": {
+    "baseline": 0.387779,
+    "baselineN": 16873,
+    "lift": -0.059779,
+    "ci95": 0.048658,
+    "ci95Clustered": 0.060061,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "head_and_shoulders",
+   "tf": "1w",
+   "band": "0.75-1.00",
+   "n": 402,
+   "hitRate": 0.353,
+   "ci95": 0.047,
+   "lift": {
+    "baseline": 0.387779,
+    "baselineN": 16873,
+    "lift": -0.034779,
+    "ci95": 0.047293,
+    "ci95Clustered": 0.055968,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "head_and_shoulders",
+   "tf": "4h",
+   "band": "0.00-0.50",
+   "n": 766,
+   "hitRate": 0.45,
+   "ci95": 0.035,
+   "lift": {
+    "baseline": 0.460243,
+    "baselineN": 11583,
+    "lift": -0.010243,
+    "ci95": 0.036382,
+    "ci95Clustered": 0.049979,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "head_and_shoulders",
+   "tf": "4h",
+   "band": "0.50-0.75",
+   "n": 572,
+   "hitRate": 0.463,
+   "ci95": 0.041,
+   "lift": {
+    "baseline": 0.460243,
+    "baselineN": 11583,
+    "lift": 0.002757,
+    "ci95": 0.041859,
+    "ci95Clustered": 0.053134,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "US stocks & ETFs",
+   "pattern": "head_and_shoulders",
+   "tf": "4h",
+   "band": "0.75-1.00",
+   "n": 713,
+   "hitRate": 0.489,
+   "ci95": 0.037,
+   "lift": {
+    "baseline": 0.460243,
+    "baselineN": 11583,
+    "lift": 0.028757,
+    "ci95": 0.037798,
+    "ci95Clustered": 0.054363,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "bearish_engulfing",
+   "tf": "1d",
+   "band": "0.50-0.75",
+   "n": 505,
+   "hitRate": 0.503,
+   "ci95": 0.044,
+   "lift": {
+    "baseline": 0.506164,
+    "baselineN": 2839,
+    "lift": -0.003164,
+    "ci95": 0.047328,
+    "ci95Clustered": 0.054476,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "bearish_engulfing",
+   "tf": "1d",
+   "band": "0.75-1.00",
+   "n": 1214,
+   "hitRate": 0.502,
+   "ci95": 0.028,
+   "lift": {
+    "baseline": 0.506164,
+    "baselineN": 2839,
+    "lift": -0.004164,
+    "ci95": 0.033605,
+    "ci95Clustered": 0.03964,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "bearish_engulfing",
+   "tf": "1h",
+   "band": "0.50-0.75",
+   "n": 3977,
+   "hitRate": 0.497,
+   "ci95": 0.016,
+   "lift": {
+    "baseline": 0.491746,
+    "baselineN": 19990,
+    "lift": 0.005254,
+    "ci95": 0.017015,
+    "ci95Clustered": 0.018002,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "bearish_engulfing",
+   "tf": "1h",
+   "band": "0.75-1.00",
+   "n": 9052,
+   "hitRate": 0.488,
+   "ci95": 0.01,
+   "lift": {
+    "baseline": 0.491746,
+    "baselineN": 19990,
+    "lift": -0.003746,
+    "ci95": 0.012412,
+    "ci95Clustered": 0.013903,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "bearish_engulfing",
+   "tf": "4h",
+   "band": "0.50-0.75",
+   "n": 2222,
+   "hitRate": 0.494,
+   "ci95": 0.021,
+   "lift": {
+    "baseline": 0.500667,
+    "baselineN": 11990,
+    "lift": -0.006667,
+    "ci95": 0.022633,
+    "ci95Clustered": 0.027942,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "bearish_engulfing",
+   "tf": "4h",
+   "band": "0.75-1.00",
+   "n": 5508,
+   "hitRate": 0.491,
+   "ci95": 0.013,
+   "lift": {
+    "baseline": 0.500667,
+    "baselineN": 11990,
+    "lift": -0.009667,
+    "ci95": 0.01595,
+    "ci95Clustered": 0.022081,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "bullish_engulfing",
+   "tf": "1d",
+   "band": "0.50-0.75",
+   "n": 474,
+   "hitRate": 0.498,
+   "ci95": 0.045,
+   "lift": {
+    "baseline": 0.493484,
+    "baselineN": 2839,
+    "lift": 0.004516,
+    "ci95": 0.048625,
+    "ci95Clustered": 0.054583,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "bullish_engulfing",
+   "tf": "1d",
+   "band": "0.75-1.00",
+   "n": 1150,
+   "hitRate": 0.501,
+   "ci95": 0.029,
+   "lift": {
+    "baseline": 0.493484,
+    "baselineN": 2839,
+    "lift": 0.007516,
+    "ci95": 0.034254,
+    "ci95Clustered": 0.0413,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "bullish_engulfing",
+   "tf": "1h",
+   "band": "0.50-0.75",
+   "n": 3939,
+   "hitRate": 0.505,
+   "ci95": 0.016,
+   "lift": {
+    "baseline": 0.504552,
+    "baselineN": 19990,
+    "lift": 0.000448,
+    "ci95": 0.017083,
+    "ci95Clustered": 0.018023,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "bullish_engulfing",
+   "tf": "1h",
+   "band": "0.75-1.00",
+   "n": 8897,
+   "hitRate": 0.487,
+   "ci95": 0.01,
+   "lift": {
+    "baseline": 0.504552,
+    "baselineN": 19990,
+    "lift": -0.017552,
+    "ci95": 0.012487,
+    "ci95Clustered": 0.01358,
+    "informative": true,
+    "reading": "below-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "bullish_engulfing",
+   "tf": "4h",
+   "band": "0.50-0.75",
+   "n": 2166,
+   "hitRate": 0.5,
+   "ci95": 0.021,
+   "lift": {
+    "baseline": 0.496997,
+    "baselineN": 11990,
+    "lift": 0.003003,
+    "ci95": 0.02288,
+    "ci95Clustered": 0.027625,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "bullish_engulfing",
+   "tf": "4h",
+   "band": "0.75-1.00",
+   "n": 5276,
+   "hitRate": 0.492,
+   "ci95": 0.013,
+   "lift": {
+    "baseline": 0.496997,
+    "baselineN": 11990,
+    "lift": -0.004997,
+    "ci95": 0.016189,
+    "ci95Clustered": 0.022003,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "double_bottom",
+   "tf": "1d",
+   "band": "0.00-0.50",
+   "n": 254,
+   "hitRate": 0.524,
+   "ci95": 0.061,
+   "lift": {
+    "baseline": 0.493484,
+    "baselineN": 2839,
+    "lift": 0.030516,
+    "ci95": 0.064114,
+    "ci95Clustered": 0.07499,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "double_bottom",
+   "tf": "1d",
+   "band": "0.50-0.75",
+   "n": 143,
+   "hitRate": 0.371,
+   "ci95": 0.079,
+   "lift": {
+    "baseline": 0.493484,
+    "baselineN": 2839,
+    "lift": -0.122484,
+    "ci95": 0.081285,
+    "ci95Clustered": 0.089128,
+    "informative": true,
+    "reading": "below-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "double_bottom",
+   "tf": "1d",
+   "band": "0.75-1.00",
+   "n": 122,
+   "hitRate": 0.475,
+   "ci95": 0.089,
+   "lift": {
+    "baseline": 0.493484,
+    "baselineN": 2839,
+    "lift": -0.018484,
+    "ci95": 0.090502,
+    "ci95Clustered": 0.100071,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "double_bottom",
+   "tf": "1h",
+   "band": "0.00-0.50",
+   "n": 4101,
+   "hitRate": 0.499,
+   "ci95": 0.015,
+   "lift": {
+    "baseline": 0.504552,
+    "baselineN": 19990,
+    "lift": -0.005552,
+    "ci95": 0.0168,
+    "ci95Clustered": 0.01992,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "double_bottom",
+   "tf": "1h",
+   "band": "0.50-0.75",
+   "n": 3666,
+   "hitRate": 0.494,
+   "ci95": 0.016,
+   "lift": {
+    "baseline": 0.504552,
+    "baselineN": 19990,
+    "lift": -0.010552,
+    "ci95": 0.017606,
+    "ci95Clustered": 0.01948,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "double_bottom",
+   "tf": "1h",
+   "band": "0.75-1.00",
+   "n": 4938,
+   "hitRate": 0.502,
+   "ci95": 0.014,
+   "lift": {
+    "baseline": 0.504552,
+    "baselineN": 19990,
+    "lift": -0.002552,
+    "ci95": 0.015573,
+    "ci95Clustered": 0.018668,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "double_bottom",
+   "tf": "4h",
+   "band": "0.00-0.50",
+   "n": 2176,
+   "hitRate": 0.5,
+   "ci95": 0.021,
+   "lift": {
+    "baseline": 0.496997,
+    "baselineN": 11990,
+    "lift": 0.003003,
+    "ci95": 0.022835,
+    "ci95Clustered": 0.029534,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "double_bottom",
+   "tf": "4h",
+   "band": "0.50-0.75",
+   "n": 1370,
+   "hitRate": 0.464,
+   "ci95": 0.026,
+   "lift": {
+    "baseline": 0.496997,
+    "baselineN": 11990,
+    "lift": -0.032997,
+    "ci95": 0.027883,
+    "ci95Clustered": 0.033591,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "double_bottom",
+   "tf": "4h",
+   "band": "0.75-1.00",
+   "n": 1508,
+   "hitRate": 0.475,
+   "ci95": 0.025,
+   "lift": {
+    "baseline": 0.496997,
+    "baselineN": 11990,
+    "lift": -0.021997,
+    "ci95": 0.026746,
+    "ci95Clustered": 0.035172,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "double_top",
+   "tf": "1d",
+   "band": "0.00-0.50",
+   "n": 252,
+   "hitRate": 0.532,
+   "ci95": 0.062,
+   "lift": {
+    "baseline": 0.506164,
+    "baselineN": 2839,
+    "lift": 0.025836,
+    "ci95": 0.064294,
+    "ci95Clustered": 0.071055,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "double_top",
+   "tf": "1d",
+   "band": "0.50-0.75",
+   "n": 149,
+   "hitRate": 0.604,
+   "ci95": 0.079,
+   "lift": {
+    "baseline": 0.506164,
+    "baselineN": 2839,
+    "lift": 0.097836,
+    "ci95": 0.080654,
+    "ci95Clustered": 0.084223,
+    "informative": true,
+    "reading": "above-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "double_top",
+   "tf": "1d",
+   "band": "0.75-1.00",
+   "n": 139,
+   "hitRate": 0.504,
+   "ci95": 0.083,
+   "lift": {
+    "baseline": 0.506164,
+    "baselineN": 2839,
+    "lift": -0.002164,
+    "ci95": 0.08513,
+    "ci95Clustered": 0.08917,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "double_top",
+   "tf": "1h",
+   "band": "0.00-0.50",
+   "n": 4074,
+   "hitRate": 0.493,
+   "ci95": 0.015,
+   "lift": {
+    "baseline": 0.491746,
+    "baselineN": 19990,
+    "lift": 0.001254,
+    "ci95": 0.016844,
+    "ci95Clustered": 0.018557,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "double_top",
+   "tf": "1h",
+   "band": "0.50-0.75",
+   "n": 3712,
+   "hitRate": 0.509,
+   "ci95": 0.016,
+   "lift": {
+    "baseline": 0.491746,
+    "baselineN": 19990,
+    "lift": 0.017254,
+    "ci95": 0.017512,
+    "ci95Clustered": 0.019085,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "double_top",
+   "tf": "1h",
+   "band": "0.75-1.00",
+   "n": 5133,
+   "hitRate": 0.492,
+   "ci95": 0.014,
+   "lift": {
+    "baseline": 0.491746,
+    "baselineN": 19990,
+    "lift": 0.000254,
+    "ci95": 0.015333,
+    "ci95Clustered": 0.018981,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "double_top",
+   "tf": "4h",
+   "band": "0.00-0.50",
+   "n": 2115,
+   "hitRate": 0.506,
+   "ci95": 0.021,
+   "lift": {
+    "baseline": 0.500667,
+    "baselineN": 11990,
+    "lift": 0.005333,
+    "ci95": 0.023111,
+    "ci95Clustered": 0.02949,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "double_top",
+   "tf": "4h",
+   "band": "0.50-0.75",
+   "n": 1385,
+   "hitRate": 0.517,
+   "ci95": 0.026,
+   "lift": {
+    "baseline": 0.500667,
+    "baselineN": 11990,
+    "lift": 0.016333,
+    "ci95": 0.027798,
+    "ci95Clustered": 0.032942,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "double_top",
+   "tf": "4h",
+   "band": "0.75-1.00",
+   "n": 1577,
+   "hitRate": 0.506,
+   "ci95": 0.025,
+   "lift": {
+    "baseline": 0.500667,
+    "baselineN": 11990,
+    "lift": 0.005333,
+    "ci95": 0.026249,
+    "ci95Clustered": 0.031275,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "hammer",
+   "tf": "1d",
+   "band": "0.50-0.75",
+   "n": 764,
+   "hitRate": 0.486,
+   "ci95": 0.035,
+   "lift": {
+    "baseline": 0.493484,
+    "baselineN": 2839,
+    "lift": -0.007484,
+    "ci95": 0.039929,
+    "ci95Clustered": 0.045708,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "hammer",
+   "tf": "1d",
+   "band": "0.75-1.00",
+   "n": 262,
+   "hitRate": 0.447,
+   "ci95": 0.06,
+   "lift": {
+    "baseline": 0.493484,
+    "baselineN": 2839,
+    "lift": -0.046484,
+    "ci95": 0.06295,
+    "ci95Clustered": 0.074577,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "hammer",
+   "tf": "1h",
+   "band": "0.50-0.75",
+   "n": 5704,
+   "hitRate": 0.505,
+   "ci95": 0.013,
+   "lift": {
+    "baseline": 0.504552,
+    "baselineN": 19990,
+    "lift": 0.000448,
+    "ci95": 0.01471,
+    "ci95Clustered": 0.016233,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "hammer",
+   "tf": "1h",
+   "band": "0.75-1.00",
+   "n": 2569,
+   "hitRate": 0.494,
+   "ci95": 0.019,
+   "lift": {
+    "baseline": 0.504552,
+    "baselineN": 19990,
+    "lift": -0.010552,
+    "ci95": 0.020538,
+    "ci95Clustered": 0.025956,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "hammer",
+   "tf": "4h",
+   "band": "0.50-0.75",
+   "n": 3460,
+   "hitRate": 0.477,
+   "ci95": 0.017,
+   "lift": {
+    "baseline": 0.496997,
+    "baselineN": 11990,
+    "lift": -0.019997,
+    "ci95": 0.018897,
+    "ci95Clustered": 0.025037,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "hammer",
+   "tf": "4h",
+   "band": "0.75-1.00",
+   "n": 1407,
+   "hitRate": 0.465,
+   "ci95": 0.026,
+   "lift": {
+    "baseline": 0.496997,
+    "baselineN": 11990,
+    "lift": -0.031997,
+    "ci95": 0.027556,
+    "ci95Clustered": 0.036004,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "head_and_shoulders",
+   "tf": "1d",
+   "band": "0.00-0.50",
+   "n": 112,
+   "hitRate": 0.473,
+   "ci95": 0.092,
+   "lift": {
+    "baseline": 0.506164,
+    "baselineN": 2839,
+    "lift": -0.033164,
+    "ci95": 0.094277,
+    "ci95Clustered": 0.0998,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "head_and_shoulders",
+   "tf": "1d",
+   "band": "0.50-0.75",
+   "n": 41,
+   "hitRate": 0.512,
+   "ci95": 0.153,
+   "lift": {
+    "baseline": 0.506164,
+    "baselineN": 2839,
+    "lift": 0.005836,
+    "ci95": 0.154108,
+    "ci95Clustered": 0.163404,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "head_and_shoulders",
+   "tf": "1d",
+   "band": "0.75-1.00",
+   "n": 65,
+   "hitRate": 0.492,
+   "ci95": 0.122,
+   "lift": {
+    "baseline": 0.506164,
+    "baselineN": 2839,
+    "lift": -0.014164,
+    "ci95": 0.122922,
+    "ci95Clustered": 0.126189,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "head_and_shoulders",
+   "tf": "1h",
+   "band": "0.00-0.50",
+   "n": 1391,
+   "hitRate": 0.492,
+   "ci95": 0.026,
+   "lift": {
+    "baseline": 0.491746,
+    "baselineN": 19990,
+    "lift": 0.000254,
+    "ci95": 0.027172,
+    "ci95Clustered": 0.031641,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "head_and_shoulders",
+   "tf": "1h",
+   "band": "0.50-0.75",
+   "n": 1347,
+   "hitRate": 0.504,
+   "ci95": 0.027,
+   "lift": {
+    "baseline": 0.491746,
+    "baselineN": 19990,
+    "lift": 0.012254,
+    "ci95": 0.027586,
+    "ci95Clustered": 0.028319,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "head_and_shoulders",
+   "tf": "1h",
+   "band": "0.75-1.00",
+   "n": 2332,
+   "hitRate": 0.485,
+   "ci95": 0.02,
+   "lift": {
+    "baseline": 0.491746,
+    "baselineN": 19990,
+    "lift": -0.006746,
+    "ci95": 0.021436,
+    "ci95Clustered": 0.025307,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "head_and_shoulders",
+   "tf": "4h",
+   "band": "0.00-0.50",
+   "n": 786,
+   "hitRate": 0.5,
+   "ci95": 0.035,
+   "lift": {
+    "baseline": 0.500667,
+    "baselineN": 11990,
+    "lift": -0.000667,
+    "ci95": 0.036083,
+    "ci95Clustered": 0.040677,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "head_and_shoulders",
+   "tf": "4h",
+   "band": "0.50-0.75",
+   "n": 583,
+   "hitRate": 0.499,
+   "ci95": 0.041,
+   "lift": {
+    "baseline": 0.500667,
+    "baselineN": 11990,
+    "lift": -0.001667,
+    "ci95": 0.041562,
+    "ci95Clustered": 0.047353,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  },
+  {
+   "scope": "major crypto pairs",
+   "pattern": "head_and_shoulders",
+   "tf": "4h",
+   "band": "0.75-1.00",
+   "n": 744,
+   "hitRate": 0.5,
+   "ci95": 0.036,
+   "lift": {
+    "baseline": 0.500667,
+    "baselineN": 11990,
+    "lift": -0.000667,
+    "ci95": 0.037026,
+    "ci95Clustered": 0.042428,
+    "informative": false,
+    "reading": "indistinguishable-from-baseline"
+   }
+  }
+ ],
+ "note": "Snapshot of the patternfetch evidence tables as of asOf. One row per (scope, pattern, timeframe, confidence-band) cell. 'lift' is the pattern's edge over the direction-matched pattern-free baseline for the same cell, with a cluster-robust 95% half-width on the difference. Gross directional, horizon 10 bars."
+}
